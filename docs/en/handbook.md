@@ -176,6 +176,12 @@ Asset metadata should include origin, rights scope, SKU, model or editor version
 
 Keep the original photograph beside the output and compare appearance, text, and demonstrated functions. Check platform dimensions and rights. Include rejected outputs and manual editing when calculating cost per usable image. If only one of ten outputs is usable, the price of a single generation is not the cost of the finished image.
 
+### Review a reference-photo draft before delivery
+
+**Evidence: DEMO.** Use a fictional café product and a practice photo authorized for this exercise. Deliver one printable poster of an agreed size with an approval record. Generate a scene with space for text, then typeset the product name and price from the seller's checked facts. Compare the draft with the source photo for shape, packaging, and labels. Review the mobile crop and print dimensions independently. If the product changes, composite the original photo. Ask the seller to confirm any missing fact before publication.
+
+Count a trial separately from a paid order or repeat purchase. The [Chinese worked guide](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) documents the hosted example and the trial setup. Contributed by the example provider, Ace Data Cloud. This exercise does not establish production performance or real earnings.
+
 <a id="c09"></a>
 ## 09 · Short video and content production
 
